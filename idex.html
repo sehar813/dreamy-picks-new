@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dreamy Picks | Creator Community</title>
+<meta name="description" content="Discover creators, inspiration and beautiful finds.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announcement">✦ Discover. Create. Inspire. ✦</div>
+
+<header class="header">
+  <a href="#" class="logo">dreamy<span>picks.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#discover">Discover</a>
+    <a href="#creators">Creators</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="nav-actions">
+    <a href="#login" class="login">Log in</a>
+    <a href="#join" class="join">Join us ↗</a>
+    <a href="#studio" class="create-btn">＋ Create</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">DISCOVER · CREATE · INSPIRE</span>
+    <h1>Your world of <span>inspiration.</span></h1>
+    <p>Discover creative people, explore beautiful finds, share your ideas and connect with an inspiring community.</p>
+    <div class="hero-buttons">
+      <a href="#discover" class="primary-btn">Explore community ↗</a>
+      <a href="#studio" class="outline-btn">Become a creator</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-image-label">
+      <span>THE CREATIVE EDIT</span>
+      <strong>Find your inspiration ♡</strong>
+    </div>
+  </div>
+</section>
+
+<section class="explore" id="discover">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">EXPLORE YOUR WORLD</span>
+      <h2>Find something <span>lovely.</span></h2>
+    </div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search fashion, beauty, lifestyle...">
+    <button id="searchBtn">Search ↗</button>
+  </div>
+
+  <div class="categories">
+    <a href="#creators" class="category fashion">
+      <div class="category-text"><span>01</span><h3>Fashion</h3><p>Style & inspiration ↗</p></div>
+    </a>
+    <a href="#creators" class="category beauty">
+      <div class="category-text"><span>02</span><h3>Beauty</h3><p>Beauty discoveries ↗</p></div>
+    </a>
+    <a href="#creators" class="category lifestyle">
+      <div class="category-text"><span>03</span><h3>Lifestyle</h3><p>Everyday inspiration ↗</p></div>
+    </a>
+    <a href="#creators" class="category tech">
+      <div class="category-text"><span>04</span><h3>Technology</h3><p>Smart discoveries ↗</p></div>
+    </a>
+  </div>
+</section>
+
+<section class="creators" id="creators">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">COMMUNITY HIGHLIGHTS</span>
+      <h2>Trending <span>discoveries.</span></h2>
+    </div>
+  </div>
+
+  <div class="posts">
+    <article class="post">
+      <div class="post-image post-fashion"></div>
+      <div class="post-info">
+        <span>FASHION & STYLE</span>
+        <h3>Everyday style inspiration</h3>
+        <p>Explore ideas and creative discoveries.</p>
+      </div>
+    </article>
+    <article class="post">
+      <div class="post-image post-beauty"></div>
+      <div class="post-info">
+        <span>BEAUTY & CARE</span>
+        <h3>Your beauty inspiration</h3>
+        <p>Discover new ideas and inspiration.</p>
+      </div>
+    </article>
+    <article class="post">
+      <div class="post-image post-home"></div>
+      <div class="post-info">
+        <span>HOME & LIFESTYLE</span>
+        <h3>Dreamy little spaces</h3>
+        <p>Make everyday feel more creative.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="dashboard" id="dashboard">
+  <div class="dashboard-heading">
+    <span class="eyebrow">YOUR CREATOR SPACE</span>
+    <h2>Creator <span>Dashboard.</span></h2>
+    <p>Keep track of your creative journey.</p>
+  </div>
+  <div class="dashboard-cards">
+    <div class="stat-card"><span>Published Posts</span><h3 id="totalPosts">0</h3><p>Your discoveries</p></div>
+    <div class="stat-card"><span>Community Likes</span><h3>♡ 0</h3><p>Likes on your content</p></div>
+    <div class="stat-card"><span>Profile Visits</span><h3>0</h3><p>People discovering you</p></div>
+  </div>
+  <a href="#studio" class="primary-btn dashboard-create">＋ Create a post</a>
+</section>
+
+<section class="creator-studio" id="studio">
+  <div class="studio-heading">
+    <span class="eyebrow">CREATOR STUDIO</span>
+    <h2>Create something <span>beautiful.</span></h2>
+    <p>Share your discoveries with the community.</p>
+  </div>
+  <div class="create-post-box">
+    <input type="text" id="postTitle" placeholder="Your post title...">
+    <select id="postCategory">
+      <option>Fashion</option><option>Beauty</option>
+      <option>Lifestyle</option><option>Technology</option>
+    </select>
+    <textarea id="postDescription" placeholder="Write something inspiring..."></textarea>
+    <input type="url" id="postLink" placeholder="Product or website link (optional)">
+    <button id="publishPost" class="primary-btn">Publish Post ↗</button>
+  </div>
+  <div id="publishedPosts"></div>
+</section>
+
+<section class="share-section" id="share">
+  <span class="eyebrow">SHARE THE INSPIRATION</span>
+  <h2>Share Dreamy <span>Picks.</span></h2>
+  <p>Scan our QR code or share the website.</p>
+  <div class="qr-card">
+    <div id="qrCode"></div>
+    <p>Scan to visit Dreamy Picks ♡</p>
+  </div>
+  <div class="share-link-box">
+    <input type="text" id="websiteLink" readonly>
+    <button id="copyLink">Copy Link</button>
+  </div>
+  <button id="shareWebsite" class="primary-btn">Share Website ↗</button>
+</section>
+
+<section class="about" id="about">
+  <span class="eyebrow">ABOUT DREAMY PICKS</span>
+  <h2>A creative <span>community.</span></h2>
+  <p>Dreamy Picks is a place to explore ideas, discover creators and share recommendations through creativity.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-main">
+    <a href="#" class="logo">dreamy<span>picks.</span></a>
+    <p>Discover more. Share what you love. ♡</p>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Dreamy Picks</span>
+    <span>Created with ♡</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
